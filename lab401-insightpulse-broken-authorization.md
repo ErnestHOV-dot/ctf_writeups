@@ -103,6 +103,7 @@ Login (Restricted) → JS Source Analysis → Endpoint Discovery
 
 - Browser DevTools (Sources)
 - `curl`
+- Burp
 
 ---
 
